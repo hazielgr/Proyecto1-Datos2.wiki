@@ -6,3 +6,4 @@
 * Los hilos en C++ tienen sus complicaciones, pero ayudan mucho para el manejo de procesos.
 * Las direcciones de memoria no se pueden guardar en un string o int, solo se pueden guardar en punteros.
 * En C++ no se puede aplicar "delete" a un dato que no sea un puntero.
+* Sockets es una buena opcion para implementar programacion cliente-servidor.
