@@ -1,5 +1,5 @@
 ### Node:
-* Se desarrollo un tipo de dato llamado Node el cual es de tipo T generico. Este posee distintos atributos en los cuales se almacenan datos deseados. Los nodos se utilizan para generar la estructura dinamica LinkedList. 
+* Se desarrollo un tipo de dato llamado Node el cual es de tipo T generico. Este posee distintos atributos en los cuales se almacenan datos deseados. Los nodos se utilizan para generar la estructura dinamica LinkedList. Posee metodos para obtener los datos almacenados y para modificarlos.
 
 ### LinkedList:
 * Se desarrolo una lista enlazada de tipo T generica, esta estructura es utilizada para ingresar los nodos genericos creados. La LinkedList posee variedad de metodos que permiten agregar, eliminar, modificar u obtener informacion de los nodos. Posee un atributo size el cual es un int que guarda el tamano de la lista.
