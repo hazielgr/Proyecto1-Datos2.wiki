@@ -4,7 +4,7 @@
 
 * Ashley Vasquez Concepción - Desarrolladora - ashleyvasquez
 
-* Mario Gudino Rovira - 2017106391 - Desarrollador - hazielgr
+* Mario Gudino Rovira - 2017106391 - Desarrollador
 
 **Responsable Técnico:**
 
