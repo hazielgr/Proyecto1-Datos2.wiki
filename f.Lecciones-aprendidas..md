@@ -6,7 +6,3 @@
 * Los hilos en C++ tienen sus complicaciones, pero ayudan mucho para el manejo de procesos.
 * Las direcciones de memoria no se pueden guardar en un string o int, solo se pueden guardar en punteros.
 * En C++ no se puede aplicar "delete" a un dato que no sea un puntero.
-### Leccion 2: 
-> Aqui Leccion 2
-### Leccion 3: 
-> Aqui Leccion 3
