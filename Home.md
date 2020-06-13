@@ -1,6 +1,6 @@
 **Equipo:**
 
-* Joseph - Desarrollador - ?
+* Joseph - 2016133677 - Desarrollador
 
 * Ashley Vasquez Concepción - Desarrolladora - ashleyvasquez
 
